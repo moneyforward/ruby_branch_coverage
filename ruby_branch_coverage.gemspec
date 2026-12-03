@@ -12,7 +12,8 @@ Gem::Specification.new do |s|
       'https://rubygems.pkg.github.com/moneyforward/ruby_branch_coverage'
 
     s.metadata["allowed_push_host"] = 'https://rubygems.pkg.github.com'
+    s.add_development_dependency "rails" # spec/dummy uses rails/all
     s.add_development_dependency "rspec-rails"
-    s.add_dependency "rails"
+    s.add_dependency "railties"
     s.add_dependency 'simplecov'
 end
